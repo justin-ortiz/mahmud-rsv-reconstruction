@@ -46,7 +46,7 @@ births_2025 <- 1000 * as.numeric(b$`Births (thousands)`[match(un, b$`Country cod
 
 # Person-years from birth to age 5.
 #
-# The UN gives the number of people at each single age on 1 July of each
+# The UN reports the number of people at each single age on 1 July of each
 # year, in thousands. A child born during 2025 is aged 0 for part of 2025
 # and part of 2026, aged 1 for part of 2026 and part of 2027, and so on.
 # So for each age from 0 to 4 we take the average of the 1 July population

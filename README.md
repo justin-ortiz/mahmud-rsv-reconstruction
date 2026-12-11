@@ -8,8 +8,8 @@ This is the one place the reconstruction is edited. Our papers that use it keep 
 
 | Version | Date | What changed | Used by |
 |---|---|---|---|
-| 1.0 | 1 November 2026 | The reconstruction as used in the delay paper preprint (Research Square, 24 October 2026) and the asthma analysis results of 24 October 2026. | rsv-maternal-delay-gavi, rsv-asthma-maternal-lmic |
-| 1.1 | 1 November 2026 | Births and person-years for the 2025 cohort now come from the UN WPP 2019 annual estimates the published model cites (build_cohort_2025.R). DALYs are now discounted to birth for the age at which each death or illness happens (mahmud_model.R). | |
+| 1.0 | November 1, 2026 | The reconstruction as used in the delay paper preprint (Research Square, October 24, 2026) and the asthma analysis results of October 24, 2026. | rsv-maternal-delay-gavi, rsv-asthma-maternal-lmic |
+| 1.1 | November 1, 2026 | Births and person-years for the 2025 cohort now come from the UN WPP 2019 annual estimates the published model cites (build_cohort_2025.R). DALYs are now discounted to birth for the age at which each death or illness happens (mahmud_model.R). | rsv-maternal-delay-gavi, rsv-asthma-maternal-lmic |
 
 ## Files
 
